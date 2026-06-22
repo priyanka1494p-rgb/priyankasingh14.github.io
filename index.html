@@ -3,501 +3,366 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Priyanka Singh — B2B Marketing Portfolio</title>
+<title>Priyanka Singh — B2B Marketing</title>
+<meta name="description" content="B2B marketer specializing in content, communications, and inbound. 6+ years across SaaS, tech, and complex B2B products.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-  :root {
-    --navy:   #1a3352;
-    --blue:   #2563eb;
-    --blue-light: #eff6ff;
-    --gold:   #b8860b;
-    --gold-light: #fefce8;
-    --green:  #166534;
-    --green-light: #f0fdf4;
-    --gray-50: #f9fafb;
-    --gray-100: #f3f4f6;
-    --gray-200: #e5e7eb;
-    --gray-500: #6b7280;
-    --gray-700: #374151;
-    --gray-900: #111827;
-    --text:   #1f2937;
-    --radius: 10px;
-  }
-  * { box-sizing: border-box; margin: 0; padding: 0; }
-  body {
-    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
-    color: var(--text);
-    background: #fff;
-    line-height: 1.6;
-  }
-  a { color: var(--blue); text-decoration: none; }
-  a:hover { text-decoration: underline; }
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+:root{
+  --bg:#fbfaf8;--paper:#ffffff;--ink:#23211d;--ink-soft:#54514a;--ink-faint:#8a877f;
+  --line:#e9e4da;--line-soft:#f0ece3;--accent:#b5481f;--accent-soft:#fbf1ea;--maxw:840px;
+}
+body{font-family:'Inter',system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.7;font-size:16px;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 28px}
+section{padding:74px 0}
+.serif{font-family:'Instrument Serif',serif;font-weight:400}
 
-  /* ── Layout ── */
-  .container { max-width: 860px; margin: 0 auto; padding: 0 24px; }
+nav{position:sticky;top:0;z-index:50;background:rgba(251,250,248,.85);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav-inner{max-width:1000px;margin:0 auto;padding:14px 28px;display:flex;align-items:center;justify-content:space-between}
+.nav-name{font-family:'Instrument Serif',serif;font-size:1.25rem;letter-spacing:.2px}
+.nav-links{display:flex;gap:22px;align-items:center}
+.nav-links a{font-size:.85rem;color:var(--ink-soft);transition:color .2s}
+.nav-links a:hover{color:var(--accent)}
 
-  /* ── Hero ── */
-  .hero {
-    background: linear-gradient(135deg, var(--navy) 0%, #2d5a8e 100%);
-    color: #fff;
-    padding: 64px 0 48px;
-  }
-  .hero-inner { max-width: 860px; margin: 0 auto; padding: 0 24px; }
-  .hero h1 { font-size: 2.6rem; font-weight: 700; letter-spacing: -0.5px; margin-bottom: 6px; }
-  .hero .title { font-size: 1.1rem; color: #93c5fd; margin-bottom: 20px; font-weight: 500; }
-  .hero .bio {
-    font-size: 1rem; line-height: 1.7; color: #cbd5e1;
-    max-width: 680px; margin-bottom: 28px;
-  }
-  .hero .bio strong { color: #fff; }
-  .tags { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 28px; }
-  .tag {
-    background: rgba(255,255,255,0.12);
-    border: 1px solid rgba(255,255,255,0.2);
-    color: #e2e8f0;
-    padding: 4px 12px;
-    border-radius: 20px;
-    font-size: 0.8rem;
-    font-weight: 500;
-  }
-  .hero-links { display: flex; gap: 12px; flex-wrap: wrap; }
-  .btn {
-    display: inline-flex; align-items: center; gap: 6px;
-    padding: 10px 20px; border-radius: 8px;
-    font-size: 0.875rem; font-weight: 600; cursor: pointer;
-    transition: opacity 0.15s;
-  }
-  .btn:hover { opacity: 0.88; text-decoration: none; }
-  .btn-white { background: #fff; color: var(--navy); }
-  .btn-outline { background: transparent; color: #fff; border: 1px solid rgba(255,255,255,0.4); }
+.eyebrow{font-size:.72rem;letter-spacing:2.5px;text-transform:uppercase;color:var(--ink-faint);margin-bottom:18px}
+h1.headline{font-family:'Instrument Serif',serif;font-size:clamp(2.4rem,4.6vw,3.3rem);line-height:1.12;letter-spacing:-.5px;margin-bottom:20px}
+h2.title{font-family:'Instrument Serif',serif;font-size:clamp(1.7rem,3.5vw,2.2rem);line-height:1.2;letter-spacing:-.3px;margin-bottom:14px}
+h3{font-size:1.02rem;font-weight:600;letter-spacing:-.1px}
+.lede{font-size:1.08rem;color:var(--ink-soft);max-width:64ch}
+p.body{color:var(--ink-soft);margin-bottom:16px}
 
-  /* ── Section ── */
-  section { padding: 56px 0; }
-  section:nth-child(even) { background: var(--gray-50); }
-  .section-label {
-    font-size: 0.75rem; font-weight: 700; letter-spacing: 1.5px;
-    text-transform: uppercase; color: var(--blue); margin-bottom: 8px;
-  }
-  h2 { font-size: 1.65rem; font-weight: 700; color: var(--navy); margin-bottom: 6px; }
-  .section-sub { color: var(--gray-500); font-size: 0.95rem; margin-bottom: 36px; }
+.hero{padding-top:60px;padding-bottom:34px}
+.hero-top{display:flex;gap:34px;align-items:center;flex-wrap:wrap;margin-bottom:24px}
+.hero-photo{width:116px;height:116px;border-radius:50%;overflow:hidden;flex-shrink:0;border:1px solid var(--line);background:var(--accent-soft)}
+.hero-photo img{width:100%;height:100%;object-fit:cover;object-position:50% 22%;display:block}
+.hero-top .htext{flex:1;min-width:280px}
+.hero-top .htext .headline{margin-bottom:0}
+.hero-tag{font-size:.95rem;color:var(--accent);font-weight:500;margin-top:8px}
+.meta-row{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:22px;font-size:.85rem;color:var(--ink-faint)}
+.actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.btn{display:inline-flex;align-items:center;gap:7px;font-size:.86rem;font-weight:500;padding:10px 18px;border-radius:8px;transition:all .2s}
+.btn-solid{background:var(--ink);color:#fff}.btn-solid:hover{background:#000}
+.btn-ghost{border:1px solid var(--line);color:var(--ink-soft)}.btn-ghost:hover{border-color:var(--ink-soft);color:var(--ink)}
 
-  /* ── Metrics ── */
-  .metrics-grid {
-    display: grid; grid-template-columns: repeat(4, 1fr);
-    gap: 16px; margin-bottom: 24px;
-  }
-  .metric-card {
-    background: var(--blue-light);
-    border: 1px solid #bfdbfe;
-    border-radius: var(--radius);
-    padding: 20px 16px;
-    text-align: center;
-  }
-  .metric-value { font-size: 2rem; font-weight: 800; color: var(--navy); line-height: 1; margin-bottom: 6px; }
-  .metric-label { font-size: 0.78rem; font-weight: 600; color: var(--gray-500); text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 4px; }
-  .metric-delta { font-size: 0.78rem; color: var(--green); font-weight: 600; }
+.rule{border:none;border-top:1px solid var(--line);max-width:1000px;margin:0 auto}
 
-  /* ── Clients ── */
-  .clients-grid { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 20px; }
-  .client-card {
-    border: 1px solid var(--gray-200);
-    border-radius: var(--radius);
-    padding: 24px;
-    background: #fff;
-    transition: box-shadow 0.15s;
-  }
-  .client-card:hover { box-shadow: 0 4px 20px rgba(0,0,0,0.08); }
-  .client-name { font-size: 1rem; font-weight: 700; color: var(--navy); margin-bottom: 2px; }
-  .client-type { font-size: 0.78rem; color: var(--blue); font-weight: 600; margin-bottom: 12px; text-transform: uppercase; letter-spacing: 0.5px; }
-  .client-desc { font-size: 0.875rem; color: var(--gray-700); line-height: 1.6; margin-bottom: 16px; }
-  .client-wins { list-style: none; }
-  .client-wins li {
-    font-size: 0.83rem; color: var(--gray-700); padding: 5px 0 5px 18px;
-    position: relative; border-top: 1px solid var(--gray-100);
-  }
-  .client-wins li:before { content: "↑"; position: absolute; left: 0; color: var(--green); font-weight: 700; }
+/* pillars */
+.pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:34px;margin-top:34px}
+.pillar h3{margin-bottom:14px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.pillar ul{list-style:none;display:grid;gap:9px}
+.pillar li{font-size:.88rem;color:var(--ink-soft);padding-left:16px;position:relative}
+.pillar li::before{content:'';position:absolute;left:0;top:.62em;width:6px;height:1px;background:var(--accent)}
 
-  /* ── Work samples ── */
-  .samples-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
-  .sample-card {
-    border: 1px solid var(--gray-200);
-    border-radius: var(--radius);
-    padding: 20px;
-    background: #fff;
-  }
-  .sample-type {
-    font-size: 0.7rem; font-weight: 700; letter-spacing: 1px; text-transform: uppercase;
-    color: var(--blue); margin-bottom: 8px;
-  }
-  .sample-title { font-size: 0.93rem; font-weight: 600; color: var(--gray-900); margin-bottom: 6px; line-height: 1.4; }
-  .sample-desc { font-size: 0.82rem; color: var(--gray-500); line-height: 1.5; }
+/* result */
+.results{background:var(--paper)}
+.results .lede{margin-bottom:30px}
+.stat-row{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line)}
+.stat{padding:24px 18px 24px 0;border-bottom:1px solid var(--line)}
+.stat .num{font-family:'Instrument Serif',serif;font-size:2rem;line-height:1;margin-bottom:8px}
+.stat .lab{font-size:.82rem;color:var(--ink-soft);line-height:1.4}
+.stat .sub{font-size:.76rem;color:var(--accent);margin-top:5px}
+.note{font-size:.82rem;color:var(--ink-faint);margin-top:22px;line-height:1.6}
 
-  /* ── Experience ── */
-  .exp-list { display: flex; flex-direction: column; gap: 0; }
-  .exp-item {
-    display: grid; grid-template-columns: 160px 1fr;
-    gap: 0 24px; padding: 20px 0;
-    border-bottom: 1px solid var(--gray-200);
-  }
-  .exp-item:first-child { border-top: 1px solid var(--gray-200); }
-  .exp-period { font-size: 0.8rem; color: var(--gray-500); padding-top: 3px; }
-  .exp-role { font-size: 0.95rem; font-weight: 700; color: var(--gray-900); margin-bottom: 2px; }
-  .exp-org { font-size: 0.85rem; color: var(--blue); font-weight: 500; margin-bottom: 6px; }
-  .exp-desc { font-size: 0.83rem; color: var(--gray-500); line-height: 1.55; }
+/* featured work cards */
+.work{background:var(--paper)}
+.work-grid{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--line);border:1px solid var(--line);margin-top:30px}
+.card{background:var(--paper);padding:24px;transition:background .2s;display:flex;flex-direction:column}
+.card:hover{background:var(--bg)}
+.card .kind{font-size:.72rem;letter-spacing:1px;text-transform:uppercase;color:var(--accent);margin-bottom:9px}
+.card h3{font-size:1rem;margin-bottom:7px;line-height:1.35}
+.card p{font-size:.86rem;color:var(--ink-soft);margin-bottom:14px;flex:1}
+.card .foot{font-size:.8rem;color:var(--ink-faint);display:flex;justify-content:space-between;align-items:center;gap:10px}
+.card .foot a{color:var(--accent);font-weight:500}.card .foot a:hover{text-decoration:underline}
 
-  /* ── Skills ── */
-  .skills-grid { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 20px; }
-  .skill-group h3 { font-size: 0.85rem; font-weight: 700; color: var(--navy); margin-bottom: 10px; padding-bottom: 6px; border-bottom: 2px solid var(--blue); }
-  .skill-list { list-style: none; }
-  .skill-list li { font-size: 0.83rem; color: var(--gray-700); padding: 4px 0; border-bottom: 1px solid var(--gray-100); }
+/* link lists */
+.linklist{margin-top:26px;border-top:1px solid var(--line)}
+.linkrow{display:flex;gap:18px;align-items:baseline;padding:15px 0;border-bottom:1px solid var(--line);transition:padding .2s}
+.linkrow:hover{padding-left:6px}
+.linkrow .idx{font-size:.8rem;color:var(--ink-faint);width:24px;flex-shrink:0}
+.linkrow .lk-title{font-size:.96rem;font-weight:500;flex:1}
+.linkrow .lk-go{font-size:.8rem;color:var(--accent);white-space:nowrap}
+.morelink{margin-top:18px;font-size:.88rem;color:var(--ink-soft)}.morelink a{color:var(--accent);font-weight:500}
 
-  /* ── Philosophy ── */
-  .philosophy {
-    background: var(--navy);
-    color: #fff;
-    padding: 48px 0;
-  }
-  .philosophy blockquote {
-    font-size: 1.2rem; line-height: 1.7; color: #cbd5e1;
-    max-width: 680px; font-style: italic;
-    border-left: 3px solid #60a5fa;
-    padding-left: 24px;
-    margin-bottom: 16px;
-  }
-  .philosophy blockquote strong { color: #fff; font-style: normal; }
-  .philosophy .attrib { font-size: 0.85rem; color: #64748b; }
+/* about */
+.about-cols{display:grid;grid-template-columns:1fr;gap:0}
+.creds{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:30px;padding-top:24px;border-top:1px solid var(--line)}
+.creds h4{font-size:.74rem;letter-spacing:1.5px;text-transform:uppercase;color:var(--ink-faint);margin-bottom:12px}
+.creds .ci{font-size:.9rem;color:var(--ink-soft);padding:6px 0}
+.creds .ci b{color:var(--ink);font-weight:600}
+.tools{font-size:.88rem;color:var(--ink-soft);margin-top:22px;padding-top:20px;border-top:1px solid var(--line)}
+.tools b{color:var(--ink);font-weight:600}
+.about .ig{font-size:.9rem;color:var(--ink-faint);margin-top:4px}
+.about .ig a{color:var(--accent);font-weight:500}
 
-  /* ── CTA ── */
-  .cta { background: var(--blue-light); border-top: 1px solid #bfdbfe; padding: 48px 0; text-align: center; }
-  .cta h2 { color: var(--navy); margin-bottom: 8px; }
-  .cta p { color: var(--gray-500); margin-bottom: 24px; }
-  .cta-links { display: flex; justify-content: center; gap: 12px; flex-wrap: wrap; }
-  .btn-navy { background: var(--navy); color: #fff; }
-  .btn-blue { background: var(--blue); color: #fff; }
+.contact{text-align:center;padding:88px 0}
+.contact h2{margin-bottom:14px}
+.contact p{color:var(--ink-soft);margin-bottom:26px}
+.contact .actions{justify-content:center}
 
-  /* ── Footer ── */
-  footer { background: var(--gray-900); color: var(--gray-500); padding: 24px 0; text-align: center; font-size: 0.8rem; }
+footer{border-top:1px solid var(--line);padding:28px 0;text-align:center;font-size:.8rem;color:var(--ink-faint)}
 
-  /* ── Responsive ── */
-  @media (max-width: 680px) {
-    .hero h1 { font-size: 1.9rem; }
-    .metrics-grid { grid-template-columns: 1fr 1fr; }
-    .clients-grid { grid-template-columns: 1fr; }
-    .samples-grid { grid-template-columns: 1fr; }
-    .skills-grid { grid-template-columns: 1fr; }
-    .exp-item { grid-template-columns: 1fr; gap: 4px; }
-    .exp-period { order: 2; }
-  }
+@media(max-width:760px){
+  section{padding:54px 0}
+  .pillars{grid-template-columns:1fr;gap:26px}
+  .stat-row{grid-template-columns:1fr 1fr}
+  .stat{padding-right:18px}
+  .work-grid,.creds{grid-template-columns:1fr}
+  .nav-links a:not(.nav-cta){display:none}
+}
 </style>
 </head>
 <body>
 
+<nav>
+  <div class="nav-inner">
+    <a href="#top" class="nav-name">Priyanka Singh</a>
+    <div class="nav-links">
+      <a href="#do">What I do</a>
+      <a href="#work">Work</a>
+      <a href="#writing">Writing</a>
+      <a href="#about">About</a>
+      <a href="mailto:priyanka.1494.p@gmail.com" class="nav-cta" style="color:var(--accent)">Get in touch</a>
+    </div>
+  </div>
+</nav>
+
 <!-- HERO -->
-<div class="hero">
-  <div class="hero-inner">
-    <h1>Priyanka Singh</h1>
-    <p class="title">Senior B2B Marketer — Content, GTM & Marketing Strategy</p>
-    <p class="bio">
-      6+ years building content, inbound, and positioning engines for <strong>B2B SaaS and tech companies</strong>.
-      I work end-to-end — strategy, execution, distribution, and the messaging in between —
-      as a one-person marketing team and a direct partner to founders and sales.
-    </p>
-    <div class="tags">
-      <span class="tag">Content Marketing</span>
-      <span class="tag">Demand Generation</span>
-      <span class="tag">Product Marketing</span>
-      <span class="tag">SEO & AEO</span>
-      <span class="tag">GTM Strategy</span>
-      <span class="tag">Founder-led Growth</span>
-      <span class="tag">B2B SaaS</span>
-      <span class="tag">AI-native</span>
+<section class="hero" id="top">
+  <div class="wrap">
+    <div class="hero-top">
+      <div class="htext">
+        <h1 class="headline">Hi, I'm Priyanka.</h1>
+        <div class="hero-tag">B2B marketer specializing in content, communications, and inbound.</div>
+      </div>
+      <div class="hero-photo"><img src="photo.jpg" alt="Priyanka Singh"></div>
     </div>
-    <div class="hero-links">
-      <a href="mailto:teamplanb01@gmail.com" class="btn btn-white">✉ Get in touch</a>
-      <a href="https://linkedin.com/in/priyankasingh14" class="btn btn-outline" target="_blank">LinkedIn ↗</a>
+    <p class="lede">I have 6+ years across SaaS, tech, and complex B2B products, working end to end — strategy, execution, distribution, and the messaging in between. Most recently as a one-person marketing function for founder-led teams (TeemGenie, ExH1B); before that, 30+ clients at an agency and enterprise marketing at Wipro. AI-native since before ChatGPT.</p>
+    <div class="meta-row">
+      <span>Delhi, India · Remote-first</span>
+      <span>MBA, IIM Indore</span>
     </div>
-  </div>
-</div>
-
-<!-- IMPACT NUMBERS -->
-<section>
-  <div class="container">
-    <p class="section-label">Proof of impact</p>
-    <h2>TeemGenie — Built from Zero</h2>
-    <p class="section-sub">Google Analytics · Apr 2025 – Jan 2026 vs. Jun 2024 – Mar 2025 (prior 9 months)</p>
-
-    <div class="metrics-grid">
-      <div class="metric-card">
-        <div class="metric-value">6,845</div>
-        <div class="metric-label">Total Sessions</div>
-        <div class="metric-delta">↑ 4,125% vs prior period</div>
-      </div>
-      <div class="metric-card">
-        <div class="metric-value">4,488</div>
-        <div class="metric-label">Total Users</div>
-        <div class="metric-delta">↑ 4,017% vs prior period</div>
-      </div>
-      <div class="metric-card">
-        <div class="metric-value">54%</div>
-        <div class="metric-label">Engagement Rate</div>
-        <div class="metric-delta">↑ 21% vs prior period</div>
-      </div>
-      <div class="metric-card">
-        <div class="metric-value">2,097</div>
-        <div class="metric-label">Google Organic Sessions</div>
-        <div class="metric-delta">↑ 23,200% vs prior period</div>
-      </div>
-    </div>
-    <div class="metrics-grid">
-      <div class="metric-card">
-        <div class="metric-value">849</div>
-        <div class="metric-label">LinkedIn Referral Sessions</div>
-        <div class="metric-delta">↑ 84,800% vs prior period</div>
-      </div>
-      <div class="metric-card">
-        <div class="metric-value">3,691</div>
-        <div class="metric-label">Engaged Sessions</div>
-        <div class="metric-delta">↑ 5,026% vs prior period</div>
-      </div>
-      <div class="metric-card">
-        <div class="metric-value">2.39</div>
-        <div class="metric-label">Views per Session</div>
-        <div class="metric-delta">↑ 18% vs prior period</div>
-      </div>
-      <div class="metric-card">
-        <div class="metric-value">41,614</div>
-        <div class="metric-label">Total Events</div>
-        <div class="metric-delta">↑ 4,133% vs prior period</div>
-      </div>
+    <div class="actions">
+      <a href="mailto:priyanka.1494.p@gmail.com" class="btn btn-solid">Get in touch</a>
+      <a href="Priyanka_Singh_CV.pdf" target="_blank" class="btn btn-ghost">Download CV ↓</a>
+      <a href="https://linkedin.com/in/priyankasingh14" target="_blank" class="btn btn-ghost">LinkedIn ↗</a>
+      <a href="https://medium.com/@PriyankaCreates" target="_blank" class="btn btn-ghost">Medium ↗</a>
     </div>
   </div>
 </section>
 
-<!-- CLIENT WORK -->
-<section>
-  <div class="container">
-    <p class="section-label">Client work</p>
-    <h2>Three Engagements, Built from Scratch</h2>
-    <p class="section-sub">Each was a zero-to-one build with a direct line to the founder and the sales pipeline.</p>
+<hr class="rule">
 
-    <div class="clients-grid">
-      <div class="client-card">
-        <div class="client-name">TeemGenie</div>
-        <div class="client-type">EOR / India Expansion · B2B SaaS</div>
-        <p class="client-desc">
-          Came in with near-zero digital presence. Built the content, SEO, and founder-LinkedIn engine for a trust-driven EOR platform targeting global founders hiring in India.
-        </p>
-        <ul class="client-wins">
-          <li>32 published blogs (decision-stage, evaluation-intent)</li>
-          <li>4 customer case studies</li>
-          <li>Positioning & messaging framework</li>
-          <li>Founder LinkedIn program (company + personal)</li>
-          <li>Sales pitch that converted a prospect</li>
+<!-- WHAT I DO -->
+<section id="do">
+  <div class="wrap">
+    <div class="eyebrow">What I do</div>
+    <h2 class="title">Content-led, across the whole system.</h2>
+    <p class="lede">My core is content and content strategy. Around it, I work on positioning and communications, and the inbound that brings it together.</p>
+    <div class="pillars">
+      <div class="pillar">
+        <h3>Content &amp; strategy</h3>
+        <ul>
+          <li>Content strategy &amp; architecture</li>
+          <li>Long-form, whitepapers, case studies</li>
+          <li>Thought leadership &amp; CXO ghostwriting</li>
+          <li>Video &amp; multimedia scripts</li>
+          <li>Editorial standards</li>
         </ul>
       </div>
-
-      <div class="client-card">
-        <div class="client-name">ExH1B</div>
-        <div class="client-type">Return-to-India Platform · Trust-critical</div>
-        <p class="client-desc">
-          Led zero-to-one content and inbound strategy for a platform supporting H-1B professionals making return-to-India decisions — a high-stakes, decision-heavy domain where trust is everything.
-        </p>
-        <ul class="client-wins">
-          <li>Positioning doc + audience research</li>
-          <li>SEO & AEO content architecture</li>
-          <li>Long-form research content (immigration, tax, finance)</li>
-          <li>Editorial standards (EEAT-aligned)</li>
-          <li>Content calendar & keyword strategy</li>
+      <div class="pillar">
+        <h3>Communications &amp; positioning</h3>
+        <ul>
+          <li>Positioning &amp; messaging</li>
+          <li>Go-to-market strategy</li>
+          <li>Competitive &amp; category research</li>
+          <li>Sales enablement</li>
+          <li>ICP &amp; audience research</li>
         </ul>
       </div>
-
-      <div class="client-card">
-        <div class="client-name">Ghaas</div>
-        <div class="client-type">Global Employment SaaS · B2B</div>
-        <p class="client-desc">
-          Led content and positioning strategy for a B2B SaaS client in the global employment space. Full-funnel content engine, competitive research, and editorial standards built from scratch.
-        </p>
-        <ul class="client-wins">
-          <li>Full-funnel content engine (SEO + distribution)</li>
-          <li>Competitive & category research</li>
-          <li>Editorial standards & content workflows</li>
-          <li>Comparison-led content strategy</li>
+      <div class="pillar">
+        <h3>Inbound</h3>
+        <ul>
+          <li>SEO, GEO/AEO &amp; search intent</li>
+          <li>Founder-led LinkedIn</li>
+          <li>Email &amp; inbound systems</li>
+          <li>Marketing communications</li>
+          <li>Analytics &amp; iteration</li>
         </ul>
       </div>
     </div>
   </div>
 </section>
 
-<!-- WORK SAMPLES -->
-<section>
-  <div class="container">
-    <p class="section-label">Work samples</p>
-    <h2>Selected Pieces</h2>
-    <p class="section-sub">A cross-section of content types, disciplines, and clients.</p>
+<!-- RECENT RESULT -->
+<section class="results">
+  <div class="wrap">
+    <div class="eyebrow">A recent result</div>
+    <h2 class="title">TeemGenie: a working inbound engine in seven months.</h2>
+    <p class="lede">As a one-person marketing function, I positioned TeemGenie against global players (Deel, Remote) and built its inbound presence from near-zero — with the focus on real evaluation-stage interest, not vanity traffic.</p>
+    <div class="stat-row">
+      <div class="stat"><div class="num">~6.8K</div><div class="lab">Sessions</div><div class="sub">from near-zero</div></div>
+      <div class="stat"><div class="num">~4.5K</div><div class="lab">Users</div><div class="sub">in 7 months</div></div>
+      <div class="stat"><div class="num">54%</div><div class="lab">Engagement rate</div><div class="sub">up from 44%</div></div>
+      <div class="stat"><div class="num">+91%</div><div class="lab">Avg engagement time</div><div class="sub">per session</div></div>
+    </div>
+    <p class="note">Source: Google Analytics 4, across the engagement. Direct, organic search, and founder-led LinkedIn were the three primary channels. I also built the sales enablement — capability, use-case, and pitch decks — and one pitch deck contributed to converting a prospect.</p>
+  </div>
+</section>
 
-    <div class="samples-grid">
-      <div class="sample-card">
-        <div class="sample-type">SEO Blog · TeemGenie</div>
-        <div class="sample-title">A Complete Cost Breakdown of Expanding to India Through an Entity vs TeemGenie</div>
-        <p class="sample-desc">Decision-stage evaluation content targeting founders weighing EOR vs entity setup. High-intent, long-form, built around a real buyer objection.</p>
+<hr class="rule">
+
+<!-- FEATURED WORK -->
+<section class="work" id="work">
+  <div class="wrap">
+    <div class="eyebrow">Featured work</div>
+    <h2 class="title">Selected pieces.</h2>
+    <p class="lede">Click through for short case studies on the strategy work. The published pieces open directly; client-confidential material is shared anonymized, on request.</p>
+    <div class="work-grid">
+
+      <div class="card">
+        <div class="kind">Marketing strategy · B2B SaaS</div>
+        <h3>TeemGenie: marketing &amp; content strategy</h3>
+        <p>Repositioned the brand and built an inbound engine from near-zero as a one-person function — the strategy and the system behind it.</p>
+        <div class="foot"><span>TeemGenie</span><a href="case-teemgenie-strategy.html">View case study →</a></div>
       </div>
 
-      <div class="sample-card">
-        <div class="sample-type">Case Study · TeemGenie</div>
-        <div class="sample-title">Case Study: MariaDB — EOR Expansion to India</div>
-        <p class="sample-desc">Challenge-solution-results narrative written to support both web conversion and sales enablement. Covers hiring, onboarding, and compliance outcomes.</p>
+      <div class="card">
+        <div class="kind">GTM strategy · Zero-to-one</div>
+        <h3>ExH1B: go-to-market from scratch</h3>
+        <p>A two-month launch in a trust-critical domain — GTM, research, content architecture, and positioning, built from nothing.</p>
+        <div class="foot"><span>ExH1B</span><a href="case-exh1b-gtm.html">View case study →</a></div>
       </div>
 
-      <div class="sample-card">
-        <div class="sample-type">Competitive Content · TeemGenie</div>
-        <div class="sample-title">Best EOR Providers in India for Startups (2025 List + Feature Comparison)</div>
-        <p class="sample-desc">Category-leader comparison blog targeting evaluation-stage queries. Built to rank and to support the sales team in competitive displacement conversations.</p>
+      <div class="card">
+        <div class="kind">Sales enablement</div>
+        <h3>TeemGenie: pitch decks &amp; sales enablement</h3>
+        <p>Decks and assets that carried the positioning into founder-led sales — one pitch deck helped convert a prospect.</p>
+        <div class="foot"><span>TeemGenie</span><a href="case-teemgenie-pitch.html">View case study →</a></div>
       </div>
 
-      <div class="sample-card">
-        <div class="sample-type">Positioning · TeemGenie</div>
-        <div class="sample-title">Client Positioning & Website Messaging Framework</div>
-        <p class="sample-desc">Full messaging architecture built for the TeemGenie website. Includes ICP definition, differentiation strategy, and copy hierarchy across key pages.</p>
+      <div class="card">
+        <div class="kind">Content · B2B SaaS</div>
+        <h3>Decision-stage content &amp; the blog program</h3>
+        <p>A cluster-based content system built around how founders actually evaluate — with the blogs live and readable.</p>
+        <div class="foot"><span>TeemGenie</span><a href="case-content-blogs.html">View case study →</a></div>
       </div>
 
-      <div class="sample-card">
-        <div class="sample-type">Thought Leadership</div>
-        <div class="sample-title">Hyperlocal Marketing: Getting It Right in 2024</div>
-        <p class="sample-desc">Published thought leadership piece on hyperlocal B2B marketing strategy — research-driven, opinion-led, written for a senior marketing audience.</p>
+      <div class="card">
+        <div class="kind">Thought leadership</div>
+        <h3>Hyperlocal marketing: getting it right</h3>
+        <p>Published, bylined thought leadership on hyperlocal B2B strategy for a senior marketing audience.</p>
+        <div class="foot"><span>Published</span><a href="sample-hyperlocal-marketing.pdf" target="_blank">Open PDF →</a></div>
       </div>
 
-      <div class="sample-card">
-        <div class="sample-type">Gated Asset · TeemGenie</div>
-        <div class="sample-title">The Complete EOR Checklist for India Expansion</div>
-        <p class="sample-desc">Decision-support asset designed for founders evaluating EOR providers. Used both as an inbound download and as a sales handoff tool.</p>
+      <div class="card">
+        <div class="kind">Guest post</div>
+        <h3>Google Business Profile for multi-location brands</h3>
+        <p>A published guest post on managing local search across many locations.</p>
+        <div class="foot"><span>Published</span><a href="sample-gmb-multilocal.pdf" target="_blank">Open PDF →</a></div>
       </div>
+
+      <div class="card">
+        <div class="kind">Video script</div>
+        <h3>AI-based inspection — product video script</h3>
+        <p>A script turning computer-vision capability into a buyer-ready narrative for a B2B manufacturing audience.</p>
+        <div class="foot"><span>Sample</span><a href="sample-video-script-ai-inspection.pdf" target="_blank">Open PDF →</a></div>
+      </div>
+
+      <div class="card">
+        <div class="kind">Content · GTM · Essay</div>
+        <h3>Fixing a B2B content strategy that was kind of working (but not really)</h3>
+        <p>A behind-the-scenes account of reshaping B2B messaging and content architecture mid-engagement.</p>
+        <div class="foot"><span>TeemGenie</span><a href="https://medium.com/@PriyankaCreates/fixing-a-b2b-content-strategy-that-was-kind-of-working-but-not-really-9f730b469fe9" target="_blank">Read on Medium →</a></div>
+      </div>
+
     </div>
   </div>
 </section>
 
-<!-- EXPERIENCE -->
-<section>
-  <div class="container">
-    <p class="section-label">Experience</p>
-    <h2>Career</h2>
-    <p class="section-sub">6+ years across enterprise marketing, agency, and independent consulting.</p>
+<hr class="rule">
 
-    <div class="exp-list">
-      <div class="exp-item">
-        <div class="exp-period">May – Dec 2025</div>
-        <div>
-          <div class="exp-role">Marketing Consultant</div>
-          <div class="exp-org">TeemGenie · Full-time</div>
-          <div class="exp-desc">One-person marketing function. Content strategy, SEO, founder LinkedIn, sales enablement, and competitive content for an India EOR platform.</div>
-        </div>
+<!-- PUBLISHED -->
+<section id="published">
+  <div class="wrap">
+    <div class="eyebrow">Published</div>
+    <h2 class="title">Blogs I wrote for TeemGenie.</h2>
+    <p class="lede">A sample of the published content, built around how founders evaluate EOR and India-expansion decisions.</p>
+    <div class="linklist">
+      <a class="linkrow" href="https://teemgenie.com/blog/indentity-vs-eor-india-expansion/" target="_blank"><span class="idx">01</span><span class="lk-title">EOR vs. Entity: the right choice for expanding your tech team in India</span><span class="lk-go">Read →</span></a>
+      <a class="linkrow" href="https://teemgenie.com/blog/build-tech-team-india-costs/" target="_blank"><span class="idx">02</span><span class="lk-title">Cost of hiring in India: Entity vs EOR vs Contractors vs BOT</span><span class="lk-go">Read →</span></a>
+      <a class="linkrow" href="https://teemgenie.com/blog/why-traditional-eors-fail-early-stage-startups/" target="_blank"><span class="idx">03</span><span class="lk-title">Why the global EOR model fails early-stage startups</span><span class="lk-go">Read →</span></a>
+      <a class="linkrow" href="https://teemgenie.com/blog/best-eor-providers-in-india-for-startups-2025/" target="_blank"><span class="idx">04</span><span class="lk-title">Best EOR providers in India for global startups (2025)</span><span class="lk-go">Read →</span></a>
+      <a class="linkrow" href="https://teemgenie.com/blog/india-compliance-guide-global-founders/" target="_blank"><span class="idx">05</span><span class="lk-title">The complete India compliance guide for global founders (2025)</span><span class="lk-go">Read →</span></a>
+      <a class="linkrow" href="https://teemgenie.com/blog/6-deel-alternatives-for-startups-hiring-in-india-2025/" target="_blank"><span class="idx">06</span><span class="lk-title">6 Deel alternatives for startups hiring in India (2025)</span><span class="lk-go">Read →</span></a>
+    </div>
+    <p class="morelink">More at <a href="https://teemgenie.com/blog" target="_blank">teemgenie.com/blog</a>.</p>
+  </div>
+</section>
+
+<!-- WRITING -->
+<section id="writing">
+  <div class="wrap">
+    <div class="eyebrow">Writing</div>
+    <h2 class="title">On Medium, and elsewhere.</h2>
+    <p class="lede">On B2B marketing, content strategy, and working with AI. Earlier, long-form editorial for Feminism In India on culture, gender, and mental health.</p>
+    <div class="linklist">
+      <a class="linkrow" href="https://medium.com/@PriyankaCreates/fixing-a-b2b-content-strategy-that-was-kind-of-working-but-not-really-9f730b469fe9" target="_blank"><span class="idx">01</span><span class="lk-title">Fixing a B2B content strategy that was kind of working (but not really)</span><span class="lk-go">Read →</span></a>
+      <a class="linkrow" href="https://medium.com/@PriyankaCreates/your-competitors-are-winning-at-seo-while-you-panic-about-ai-f4f2ea7353b9" target="_blank"><span class="idx">02</span><span class="lk-title">Your competitors are winning at SEO while you panic about AI</span><span class="lk-go">Read →</span></a>
+      <a class="linkrow" href="https://medium.com/@PriyankaCreates/ai-is-making-your-writing-forgettable-heres-how-to-use-it-without-losing-authenticity-31921b36edca" target="_blank"><span class="idx">03</span><span class="lk-title">AI is making your writing forgettable — how to use it without losing authenticity</span><span class="lk-go">Read →</span></a>
+      <a class="linkrow" href="https://medium.com/@PriyankaCreates/the-8-ss-of-business-writing-every-b2b-marketer-needs-to-know-20860e579e8a" target="_blank"><span class="idx">04</span><span class="lk-title">The 8 S's of business writing every B2B marketer needs to know</span><span class="lk-go">Read →</span></a>
+      <a class="linkrow" href="https://medium.com/@PriyankaCreates/3-writing-mistakes-that-make-your-b2b-content-sound-boring-7f6580d5dae2" target="_blank"><span class="idx">05</span><span class="lk-title">3 writing mistakes that make your B2B content sound boring</span><span class="lk-go">Read →</span></a>
+    </div>
+    <p class="morelink">More at <a href="https://medium.com/@PriyankaCreates" target="_blank">medium.com/@PriyankaCreates</a>.</p>
+  </div>
+</section>
+
+<hr class="rule">
+
+<!-- ABOUT -->
+<section class="about" id="about">
+  <div class="wrap">
+    <div class="eyebrow">About</div>
+    <h2 class="title">A bit more about me.</h2>
+    <p class="body">I'm a B2B marketer with 6+ years running content, communications, and inbound for SaaS, tech, and complex B2B products. I work end to end — strategy, execution, distribution, and the messaging in between. Most recently I've worked as a one-person marketing team and a direct partner to founders, sales, and design teams.</p>
+    <p class="body">Before going independent: enterprise marketing inside Wipro's Telecommunications BU (including content for Mobile World Congress), client-facing content lead across 30+ B2B accounts at an agency, and long-form editorial for Feminism In India.</p>
+    <p class="body">Alongside marketing, I'm an independent multi-disciplinary artist — a crochet and jewellery designer, and a hula-hoop teacher and performer, with 1:1 students, workshops, and community jams in Goa and Delhi. I've built each of these from zero to community to revenue.</p>
+    <p class="ig">On Instagram: <a href="https://instagram.com/pink__flows" target="_blank">@pink__flows ↗</a> · 2.5K+ community</p>
+    <div class="creds">
+      <div>
+        <h4>Education</h4>
+        <div class="ci"><b>MBA (PGDM)</b> — IIM Indore</div>
+        <div class="ci"><b>B.Tech</b> — IGDTUW, Delhi</div>
       </div>
-      <div class="exp-item">
-        <div class="exp-period">Nov – Dec 2025</div>
-        <div>
-          <div class="exp-role">Marketing Consultant</div>
-          <div class="exp-org">ExH1B · Full-time</div>
-          <div class="exp-desc">Zero-to-one content and inbound strategy for a trust-critical return-to-India platform targeting H-1B professionals.</div>
-        </div>
+      <div>
+        <h4>Certifications</h4>
+        <div class="ci"><b>HubSpot</b> — Inbound Certified</div>
+        <div class="ci"><b>HubSpot</b> — Content Marketing</div>
+        <div class="ci"><b>HubSpot</b> — Digital Marketing</div>
       </div>
-      <div class="exp-item">
-        <div class="exp-period">Feb – May 2025</div>
-        <div>
-          <div class="exp-role">Content Marketing Consultant</div>
-          <div class="exp-org">Ghaas · Part-time</div>
-          <div class="exp-desc">Full-funnel content engine, competitive research, and editorial standards for a B2B SaaS client in global employment.</div>
-        </div>
-      </div>
-      <div class="exp-item">
-        <div class="exp-period">Dec 2022 – May 2024</div>
-        <div>
-          <div class="exp-role">Senior Content Specialist</div>
-          <div class="exp-org">ContentNinja · Full-time</div>
-          <div class="exp-desc">Client-facing content lead across 30+ B2B accounts in SaaS, fintech, edtech, and financial services. Long-form blogs, whitepapers, case studies, email campaigns.</div>
-        </div>
-      </div>
-      <div class="exp-item">
-        <div class="exp-period">Jun 2018 – Jul 2019</div>
-        <div>
-          <div class="exp-role">Senior Executive, Strategic Marketing</div>
-          <div class="exp-org">Wipro Limited — Telecommunications BU · Full-time</div>
-          <div class="exp-desc">Embedded in enterprise marketing team. Content and comms for global events including Mobile World Congress. Worked with senior technical SMEs to translate complex capabilities into buyer-facing content.</div>
-        </div>
-      </div>
+    </div>
+    <p class="tools"><b>Tools &amp; AI:</b> ChatGPT, Claude, Gemini, Perplexity · GA4, Search Console, Ahrefs, SEMrush · HubSpot · Notion, Asana, ClickUp</p>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <div class="wrap">
+    <h2 class="title">Let's talk.</h2>
+    <p>Open to senior B2B marketing roles — Head of Marketing / Fractional CMO, Content Lead, Product Marketing, Marketing Communications — and selective consulting in SaaS and tech.</p>
+    <div class="actions">
+      <a href="mailto:priyanka.1494.p@gmail.com" class="btn btn-solid">priyanka.1494.p@gmail.com</a>
+      <a href="Priyanka_Singh_CV.pdf" target="_blank" class="btn btn-ghost">Download CV ↓</a>
+      <a href="https://linkedin.com/in/priyankasingh14" target="_blank" class="btn btn-ghost">LinkedIn ↗</a>
     </div>
   </div>
 </section>
 
-<!-- SKILLS -->
-<section>
-  <div class="container">
-    <p class="section-label">Capabilities</p>
-    <h2>What I Do</h2>
-    <p class="section-sub">Strategy through execution, with a preference for the messy middle where most marketing actually breaks.</p>
-
-    <div class="skills-grid">
-      <div class="skill-group">
-        <h3>Content Marketing</h3>
-        <ul class="skill-list">
-          <li>Long-form content strategy</li>
-          <li>SEO & AEO architecture</li>
-          <li>Case studies & whitepapers</li>
-          <li>Thought leadership / CXO ghostwriting</li>
-          <li>Editorial standards & workflows</li>
-          <li>Content-to-revenue mapping</li>
-        </ul>
-      </div>
-      <div class="skill-group">
-        <h3>Demand Generation</h3>
-        <ul class="skill-list">
-          <li>Inbound content programs</li>
-          <li>Founder-led LinkedIn strategy</li>
-          <li>Email campaigns & outreach</li>
-          <li>Gated asset creation & distribution</li>
-          <li>GA4 analytics & iteration</li>
-          <li>Organic social distribution</li>
-        </ul>
-      </div>
-      <div class="skill-group">
-        <h3>Product Marketing</h3>
-        <ul class="skill-list">
-          <li>Positioning & messaging frameworks</li>
-          <li>ICP & buyer persona research</li>
-          <li>Competitive intelligence</li>
-          <li>GTM & launch strategy</li>
-          <li>Sales enablement materials</li>
-          <li>Website copy & landing pages</li>
-        </ul>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- PHILOSOPHY -->
-<div class="philosophy">
-  <div class="container">
-    <blockquote>
-      "Content is part of the larger system. It only works when it's connected to the sales cycle, the founder's vision, and what's actually happening in buyer conversations. <strong>Even in B2B, you're selling to people.</strong>"
-    </blockquote>
-    <p class="attrib">— Priyanka Singh</p>
-  </div>
-</div>
-
-<!-- CTA -->
-<div class="cta">
-  <div class="container">
-    <h2>Open to senior B2B marketing roles</h2>
-    <p>Lead, Senior Manager, or Head of Content / Marketing · B2B SaaS & tech</p>
-    <div class="cta-links">
-      <a href="mailto:teamplanb01@gmail.com" class="btn btn-navy">✉ teamplanb01@gmail.com</a>
-      <a href="https://linkedin.com/in/priyankasingh14" class="btn btn-blue" target="_blank">LinkedIn ↗</a>
-    </div>
-  </div>
-</div>
-
-<!-- FOOTER -->
 <footer>
-  <div class="container">
-    Priyanka Singh · B2B Marketing Portfolio · 2026
-  </div>
+  <div class="wrap">Priyanka Singh · B2B Marketing · 2026</div>
 </footer>
 
 </body>
